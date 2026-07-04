@@ -1,0 +1,17 @@
+Flask
+gunicorn
+
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+matplotlib
+shap
+
+Jinja2
+Werkzeug
+itsdangerous
+click
+blinker
