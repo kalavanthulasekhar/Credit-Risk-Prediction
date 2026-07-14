@@ -226,6 +226,7 @@ AI and Machine Learning Engineer
 Python Developer | Flask Developer | Machine Learning Enthusiast
 
 GitHub: <https://github.com/kalavanthulasekhar>
+deploy link:-https://credit-risk-prediction-t64a.onrender.com
 
 ## License
 
